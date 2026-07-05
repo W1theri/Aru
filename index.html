@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учителя английского языка</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav">
+            <a class="logo" href="#">English Teachers</a>
+            <div class="nav-links" aria-label="Основная навигация">
+                <a href="#teachers">Учителя</a>
+                <a href="#programs">Курсы</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+        </nav>
+
+        <section class="hero-content">
+            <p class="eyebrow">Онлайн и офлайн занятия</p>
+            <h1>Найдите учителя английского, с которым хочется говорить</h1>
+            <p class="hero-text">
+                Подготовка к экзаменам, разговорная практика, школьная программа и английский
+                для путешествий. Занятия подбираются под уровень, цель и темп ученика.
+            </p>
+            <div class="hero-actions">
+                <a class="button primary" href="#contacts">Записаться</a>
+                <a class="button secondary" href="#teachers">Посмотреть учителей</a>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="section intro" aria-label="Преимущества">
+            <article>
+                <strong>1 на 1</strong>
+                <span>Индивидуальный план для каждого ученика.</span>
+            </article>
+            <article>
+                <strong>A1-C1</strong>
+                <span>От первых фраз до уверенного общения.</span>
+            </article>
+            <article>
+                <strong>90%</strong>
+                <span>Практики речи уже на первом занятии.</span>
+            </article>
+        </section>
+
+        <section class="section" id="teachers">
+            <div class="section-heading">
+                <p class="eyebrow">Наша команда</p>
+                <h2>Преподаватели английского</h2>
+                <p>Каждый учитель помогает не просто учить правила, а использовать язык в реальной жизни.</p>
+            </div>
+
+            <div class="teacher-grid">
+                <article class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Портрет учителя английского Анны Сергеевны">
+                    <div class="teacher-info">
+                        <span class="tag">Разговорный английский</span>
+                        <h3>Анна Сергеевна</h3>
+                        <p>10 лет опыта. Помогает преодолеть страх говорить и объясняет грамматику простым языком.</p>
+                    </div>
+                </article>
+
+                <article class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Портрет учителя английского Ильи Владимировича">
+                    <div class="teacher-info">
+                        <span class="tag">Экзамены</span>
+                        <h3>Илья Владимирович</h3>
+                        <p>Готовит к IELTS, ЕНТ и школьным экзаменам. Учит строить ответы четко и уверенно.</p>
+                    </div>
+                </article>
+
+                <article class="teacher-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Портрет учителя английского Марины Олеговны">
+                    <div class="teacher-info">
+                        <span class="tag">Дети и подростки</span>
+                        <h3>Марина Олеговна</h3>
+                        <p>Делает уроки живыми: игры, диалоги, мини-проекты и понятные домашние задания.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section programs" id="programs">
+            <div class="section-heading">
+                <p class="eyebrow">Форматы обучения</p>
+                <h2>Выберите подходящий курс</h2>
+            </div>
+
+            <div class="program-list">
+                <article>
+                    <h3>Английский для школы</h3>
+                    <p>Разбор тем, помощь с домашними заданиями, подготовка к контрольным.</p>
+                </article>
+                <article>
+                    <h3>Speaking Club</h3>
+                    <p>Разговорная практика, полезные фразы, произношение и уверенность в диалогах.</p>
+                </article>
+                <article>
+                    <h3>Подготовка к экзаменам</h3>
+                    <p>Структура экзамена, тренировка письма, аудирования, чтения и устной части.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contacts">
+            <div>
+                <p class="eyebrow">Первый шаг</p>
+                <h2>Запишитесь на пробный урок</h2>
+                <p>Оставьте заявку, и мы подберем преподавателя под вашу цель и расписание.</p>
+            </div>
+
+            <form class="contact-form" id="lesson-form">
+                <label>
+                    Имя
+                    <input type="text" name="name" placeholder="Ваше имя">
+                </label>
+                <label>
+                    Цель обучения
+                    <select name="goal">
+                        <option>Разговорный английский</option>
+                        <option>Школьная программа</option>
+                        <option>Подготовка к экзамену</option>
+                        <option>Английский для путешествий</option>
+                    </select>
+                </label>
+                <label>
+                    Телефон или email
+                    <input type="text" name="contact" placeholder="+7 777 000 00 00">
+                </label>
+                <button type="submit">Отправить заявку</button>
+                <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 English Teachers. Учим английский понятно, спокойно и с практикой.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
